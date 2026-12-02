@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:14Z",
+ "generated": "2026-12-02T21:04Z",
  "render_version": "2026.10.09-xs",
  "data_version": "2026.08.26-multimodel",
  "model": "HRRR",
@@ -10,6 +10,440 @@
    "dx_km": 3.0,
    "cycles": [
     {
+     "id": "2026120220",
+     "model": "hrrr",
+     "label": "20Z",
+     "date": "20261202",
+     "hour": "20",
+     "init": "2026-12-02T20:00Z",
+     "render_version": "2026.10.09-xs",
+     "run_h": 4,
+     "run_h_expected": 18,
+     "complete": false,
+     "frames": [
+      {
+       "fh": 1,
+       "valid": "2026-12-02T21:00Z",
+       "valid_short": "21Z",
+       "valid_label": "21Z Wed 02 Dec",
+       "image": "maps/cloudtype_hrrr_2026120220z_f01.png",
+       "data": "data/cols_hrrr_2026120220z_f01.bin",
+       "counts": {
+        "clear": 16931,
+        "stratiform": 6191,
+        "cumulus": 675,
+        "tcu": 0,
+        "anvil_att": 0,
+        "anvil_det": 0,
+        "cirrus": 32
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "stratiform",
+         "top_kft": 0.6,
+         "top_c": 20.2,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "stratiform",
+         "top_kft": 0.6,
+         "top_c": 20.1,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "cumulus",
+         "top_kft": 2.0,
+         "top_c": 19.3,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "stratiform",
+         "top_kft": 2.0,
+         "top_c": 19.4,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "stratiform",
+         "top_kft": 2.0,
+         "top_c": 19.4,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-20": {
+         "key": "stratiform",
+         "top_kft": 2.0,
+         "top_c": 19.4,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LZ-1": {
+         "key": "stratiform",
+         "top_kft": 2.0,
+         "top_c": 19.4,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "stratiform",
+         "top_kft": 0.6,
+         "top_c": 20.1,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120220z_f01.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 4.06,
+        "0": 4.81,
+        "-5": 5.52,
+        "-10": 6.21,
+        "-20": 7.5
+       }
+      },
+      {
+       "fh": 2,
+       "valid": "2026-12-02T22:00Z",
+       "valid_short": "22Z",
+       "valid_label": "22Z Wed 02 Dec",
+       "image": "maps/cloudtype_hrrr_2026120220z_f02.png",
+       "data": "data/cols_hrrr_2026120220z_f02.bin",
+       "counts": {
+        "clear": 17320,
+        "stratiform": 5530,
+        "cumulus": 979,
+        "tcu": 0,
+        "anvil_att": 0,
+        "anvil_det": 0,
+        "cirrus": 0
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "cumulus",
+         "top_kft": 3.6,
+         "top_c": 16.6,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "stratiform",
+         "top_kft": 3.6,
+         "top_c": 16.7,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "stratiform",
+         "top_kft": 0.6,
+         "top_c": 19.8,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "stratiform",
+         "top_kft": 0.6,
+         "top_c": 20.0,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-20": {
+         "key": "stratiform",
+         "top_kft": 0.6,
+         "top_c": 20.1,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LZ-1": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "stratiform",
+         "top_kft": 0.6,
+         "top_c": 19.3,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120220z_f02.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 4.06,
+        "0": 4.79,
+        "-5": 5.5,
+        "-10": 6.21,
+        "-20": 7.54
+       }
+      },
+      {
+       "fh": 3,
+       "valid": "2026-12-02T23:00Z",
+       "valid_short": "23Z",
+       "valid_label": "23Z Wed 02 Dec",
+       "image": "maps/cloudtype_hrrr_2026120220z_f03.png",
+       "data": "data/cols_hrrr_2026120220z_f03.bin",
+       "counts": {
+        "clear": 17597,
+        "stratiform": 5035,
+        "cumulus": 1191,
+        "tcu": 0,
+        "anvil_att": 0,
+        "anvil_det": 0,
+        "cirrus": 6
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-20": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LZ-1": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "stratiform",
+         "top_kft": 0.6,
+         "top_c": 19.3,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120220z_f03.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 3.99,
+        "0": 4.73,
+        "-5": 5.47,
+        "-10": 6.18,
+        "-20": 7.54
+       }
+      },
+      {
+       "fh": 4,
+       "valid": "2026-12-03T00:00Z",
+       "valid_short": "00Z",
+       "valid_label": "00Z Thu 03 Dec",
+       "image": "maps/cloudtype_hrrr_2026120220z_f04.png",
+       "data": "data/cols_hrrr_2026120220z_f04.bin",
+       "counts": {
+        "clear": 17967,
+        "stratiform": 4660,
+        "cumulus": 1202,
+        "tcu": 0,
+        "anvil_att": 0,
+        "anvil_det": 0,
+        "cirrus": 0
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-20": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LZ-1": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120220z_f04.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 4.02,
+        "0": 4.77,
+        "-5": 5.49,
+        "-10": 6.18,
+        "-20": 7.54
+       }
+      }
+     ]
+    },
+    {
      "id": "2026120219",
      "model": "hrrr",
      "label": "19Z",
@@ -17,9 +451,9 @@
      "hour": "19",
      "init": "2026-12-02T19:00Z",
      "render_version": "2026.10.09-xs",
-     "run_h": 8,
+     "run_h": 18,
      "run_h_expected": 18,
-     "complete": false,
+     "complete": true,
      "frames": [
       {
        "fh": 1,
@@ -652,6 +1086,111 @@
        }
       },
       {
+       "fh": 7,
+       "valid": "2026-12-03T02:00Z",
+       "valid_short": "02Z",
+       "valid_label": "02Z Thu 03 Dec",
+       "image": "maps/cloudtype_hrrr_2026120219z_f07.png",
+       "data": "data/cols_hrrr_2026120219z_f07.bin",
+       "counts": {
+        "clear": 18188,
+        "stratiform": 4405,
+        "cumulus": 1236,
+        "tcu": 0,
+        "anvil_att": 0,
+        "anvil_det": 0,
+        "cirrus": 0
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "stratiform",
+         "top_kft": 2.1,
+         "top_c": 19.2,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-20": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LZ-1": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120219z_f07.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 4.08,
+        "0": 4.78,
+        "-5": 5.45,
+        "-10": 6.11,
+        "-20": 7.52
+       }
+      },
+      {
        "fh": 8,
        "valid": "2026-12-03T03:00Z",
        "valid_short": "03Z",
@@ -859,6 +1398,951 @@
         "-5": 5.46,
         "-10": 6.12,
         "-20": 7.5
+       }
+      },
+      {
+       "fh": 10,
+       "valid": "2026-12-03T05:00Z",
+       "valid_short": "05Z",
+       "valid_label": "05Z Thu 03 Dec",
+       "image": "maps/cloudtype_hrrr_2026120219z_f10.png",
+       "data": "data/cols_hrrr_2026120219z_f10.bin",
+       "counts": {
+        "clear": 17492,
+        "stratiform": 5411,
+        "cumulus": 889,
+        "tcu": 0,
+        "anvil_att": 0,
+        "anvil_det": 0,
+        "cirrus": 37
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-20": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LZ-1": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120219z_f10.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 4.07,
+        "0": 4.77,
+        "-5": 5.47,
+        "-10": 6.13,
+        "-20": 7.52
+       }
+      },
+      {
+       "fh": 11,
+       "valid": "2026-12-03T06:00Z",
+       "valid_short": "06Z",
+       "valid_label": "06Z Thu 03 Dec",
+       "image": "maps/cloudtype_hrrr_2026120219z_f11.png",
+       "data": "data/cols_hrrr_2026120219z_f11.bin",
+       "counts": {
+        "clear": 17006,
+        "stratiform": 5887,
+        "cumulus": 805,
+        "tcu": 0,
+        "anvil_att": 0,
+        "anvil_det": 0,
+        "cirrus": 131
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-20": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LZ-1": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120219z_f11.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 4.04,
+        "0": 4.76,
+        "-5": 5.45,
+        "-10": 6.12,
+        "-20": 7.52
+       }
+      },
+      {
+       "fh": 12,
+       "valid": "2026-12-03T07:00Z",
+       "valid_short": "07Z",
+       "valid_label": "07Z Thu 03 Dec",
+       "image": "maps/cloudtype_hrrr_2026120219z_f12.png",
+       "data": "data/cols_hrrr_2026120219z_f12.bin",
+       "counts": {
+        "clear": 16452,
+        "stratiform": 5718,
+        "cumulus": 1406,
+        "tcu": 0,
+        "anvil_att": 0,
+        "anvil_det": 0,
+        "cirrus": 253
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-20": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LZ-1": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120219z_f12.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 4.0,
+        "0": 4.73,
+        "-5": 5.45,
+        "-10": 6.13,
+        "-20": 7.52
+       }
+      },
+      {
+       "fh": 13,
+       "valid": "2026-12-03T08:00Z",
+       "valid_short": "08Z",
+       "valid_label": "08Z Thu 03 Dec",
+       "image": "maps/cloudtype_hrrr_2026120219z_f13.png",
+       "data": "data/cols_hrrr_2026120219z_f13.bin",
+       "counts": {
+        "clear": 15741,
+        "stratiform": 5685,
+        "cumulus": 1588,
+        "tcu": 0,
+        "anvil_att": 0,
+        "anvil_det": 0,
+        "cirrus": 815
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-20": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LZ-1": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120219z_f13.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 4.0,
+        "0": 4.73,
+        "-5": 5.45,
+        "-10": 6.14,
+        "-20": 7.52
+       }
+      },
+      {
+       "fh": 14,
+       "valid": "2026-12-03T09:00Z",
+       "valid_short": "09Z",
+       "valid_label": "09Z Thu 03 Dec",
+       "image": "maps/cloudtype_hrrr_2026120219z_f14.png",
+       "data": "data/cols_hrrr_2026120219z_f14.bin",
+       "counts": {
+        "clear": 15250,
+        "stratiform": 6041,
+        "cumulus": 1364,
+        "tcu": 0,
+        "anvil_att": 0,
+        "anvil_det": 0,
+        "cirrus": 1174
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "cumulus",
+         "top_kft": 5.2,
+         "top_c": 14.2,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.2,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "cumulus",
+         "top_kft": 5.2,
+         "top_c": 14.2,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "cumulus",
+         "top_kft": 5.2,
+         "top_c": 14.2,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "cumulus",
+         "top_kft": 5.2,
+         "top_c": 14.2,
+         "iwp": 0.0,
+         "dbz": -5.4
+        },
+        "SLC-20": {
+         "key": "cumulus",
+         "top_kft": 6.9,
+         "top_c": 11.7,
+         "iwp": 0.0,
+         "dbz": 15.4
+        },
+        "LZ-1": {
+         "key": "cumulus",
+         "top_kft": 8.6,
+         "top_c": 10.7,
+         "iwp": 0.0,
+         "dbz": 19.9
+        },
+        "SLC-36": {
+         "key": "cumulus",
+         "top_kft": 8.6,
+         "top_c": 10.7,
+         "iwp": 0.0,
+         "dbz": 24.8
+        },
+        "SLC-46": {
+         "key": "cumulus",
+         "top_kft": 8.6,
+         "top_c": 10.7,
+         "iwp": 0.0,
+         "dbz": 24.8
+        },
+        "KTTS": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.3,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "cumulus",
+         "top_kft": 8.6,
+         "top_c": 10.7,
+         "iwp": 0.0,
+         "dbz": 22.9
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120219z_f14.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 4.03,
+        "0": 4.73,
+        "-5": 5.46,
+        "-10": 6.15,
+        "-20": 7.48
+       }
+      },
+      {
+       "fh": 15,
+       "valid": "2026-12-03T10:00Z",
+       "valid_short": "10Z",
+       "valid_label": "10Z Thu 03 Dec",
+       "image": "maps/cloudtype_hrrr_2026120219z_f15.png",
+       "data": "data/cols_hrrr_2026120219z_f15.bin",
+       "counts": {
+        "clear": 15067,
+        "stratiform": 6674,
+        "cumulus": 1035,
+        "tcu": 1,
+        "anvil_att": 118,
+        "anvil_det": 0,
+        "cirrus": 934
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.0,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "stratiform",
+         "top_kft": 6.9,
+         "top_c": 11.7,
+         "iwp": 0.0,
+         "dbz": -0.1
+        },
+        "SLC-40": {
+         "key": "stratiform",
+         "top_kft": 6.9,
+         "top_c": 11.7,
+         "iwp": 0.0,
+         "dbz": 5.8
+        },
+        "SLC-37B": {
+         "key": "stratiform",
+         "top_kft": 6.9,
+         "top_c": 11.7,
+         "iwp": 0.0,
+         "dbz": -3.1
+        },
+        "SLC-20": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.2,
+         "iwp": 0.0,
+         "dbz": -9.5
+        },
+        "LZ-1": {
+         "key": "stratiform",
+         "top_kft": 6.9,
+         "top_c": 11.7,
+         "iwp": 0.0,
+         "dbz": -5.2
+        },
+        "SLC-36": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120219z_f15.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 4.01,
+        "0": 4.74,
+        "-5": 5.48,
+        "-10": 6.17,
+        "-20": 7.52
+       }
+      },
+      {
+       "fh": 16,
+       "valid": "2026-12-03T11:00Z",
+       "valid_short": "11Z",
+       "valid_label": "11Z Thu 03 Dec",
+       "image": "maps/cloudtype_hrrr_2026120219z_f16.png",
+       "data": "data/cols_hrrr_2026120219z_f16.bin",
+       "counts": {
+        "clear": 14411,
+        "stratiform": 7039,
+        "cumulus": 1497,
+        "tcu": 0,
+        "anvil_att": 146,
+        "anvil_det": 6,
+        "cirrus": 730
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -9.9
+        },
+        "SLC-41": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-20": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LZ-1": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 13.9,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.1,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120219z_f16.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 3.97,
+        "0": 4.73,
+        "-5": 5.48,
+        "-10": 6.18,
+        "-20": 7.54
+       }
+      },
+      {
+       "fh": 17,
+       "valid": "2026-12-03T12:00Z",
+       "valid_short": "12Z",
+       "valid_label": "12Z Thu 03 Dec",
+       "image": "maps/cloudtype_hrrr_2026120219z_f17.png",
+       "data": "data/cols_hrrr_2026120219z_f17.bin",
+       "counts": {
+        "clear": 15149,
+        "stratiform": 6924,
+        "cumulus": 1216,
+        "tcu": 0,
+        "anvil_att": 0,
+        "anvil_det": 0,
+        "cirrus": 540
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.0,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-20": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.1,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LZ-1": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.1,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.1,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.1,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.1,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120219z_f17.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 3.97,
+        "0": 4.74,
+        "-5": 5.49,
+        "-10": 6.19,
+        "-20": 7.55
+       }
+      },
+      {
+       "fh": 18,
+       "valid": "2026-12-03T13:00Z",
+       "valid_short": "13Z",
+       "valid_label": "13Z Thu 03 Dec",
+       "image": "maps/cloudtype_hrrr_2026120219z_f18.png",
+       "data": "data/cols_hrrr_2026120219z_f18.bin",
+       "counts": {
+        "clear": 14723,
+        "stratiform": 6659,
+        "cumulus": 1369,
+        "tcu": 4,
+        "anvil_att": 22,
+        "anvil_det": 0,
+        "cirrus": 1052
+       },
+       "sites": {
+        "LC-39A": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "LC-39B": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 14.0,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-41": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-40": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-37B": {
+         "key": "clear",
+         "top_kft": null,
+         "top_c": null,
+         "iwp": 0.0,
+         "dbz": 5.8
+        },
+        "SLC-20": {
+         "key": "cumulus",
+         "top_kft": 5.2,
+         "top_c": 14.2,
+         "iwp": 0.0,
+         "dbz": 3.2
+        },
+        "LZ-1": {
+         "key": "cumulus",
+         "top_kft": 5.2,
+         "top_c": 14.2,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-36": {
+         "key": "cumulus",
+         "top_kft": 5.2,
+         "top_c": 14.2,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "SLC-46": {
+         "key": "cumulus",
+         "top_kft": 5.2,
+         "top_c": 14.2,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KTTS": {
+         "key": "stratiform",
+         "top_kft": 5.2,
+         "top_c": 13.9,
+         "iwp": 0.0,
+         "dbz": -10.0
+        },
+        "KXMR": {
+         "key": "cumulus",
+         "top_kft": 5.2,
+         "top_c": 14.2,
+         "iwp": 0.0,
+         "dbz": -10.0
+        }
+       },
+       "xs": "xs/xs_hrrr_2026120219z_f18.xsz",
+       "xs_src": "diagnosed from rain, snow and graupel",
+       "iso": {
+        "5": 3.9,
+        "0": 4.78,
+        "-5": 5.52,
+        "-10": 6.2,
+        "-20": 7.57
        }
       }
      ]
@@ -11628,1910 +13112,6 @@
        }
       }
      ]
-    },
-    {
-     "id": "2026120214",
-     "model": "hrrr",
-     "label": "14Z",
-     "date": "20261202",
-     "hour": "14",
-     "init": "2026-12-02T14:00Z",
-     "render_version": "2026.10.09-xs",
-     "run_h": 18,
-     "run_h_expected": 18,
-     "complete": true,
-     "frames": [
-      {
-       "fh": 1,
-       "valid": "2026-12-02T15:00Z",
-       "valid_short": "15Z",
-       "valid_label": "15Z Wed 02 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f01.png",
-       "data": "data/cols_hrrr_2026120214z_f01.bin",
-       "counts": {
-        "clear": 13709,
-        "stratiform": 8763,
-        "cumulus": 1357,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 0
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.8,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.9,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.8,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "stratiform",
-         "top_kft": 0.5,
-         "top_c": 20.4,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "stratiform",
-         "top_kft": 0.5,
-         "top_c": 20.4,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 19.8,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "stratiform",
-         "top_kft": 0.5,
-         "top_c": 20.3,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f01.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.06,
-        "0": 4.76,
-        "-5": 5.44,
-        "-10": 6.08,
-        "-20": 7.29
-       }
-      },
-      {
-       "fh": 2,
-       "valid": "2026-12-02T16:00Z",
-       "valid_short": "16Z",
-       "valid_label": "16Z Wed 02 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f02.png",
-       "data": "data/cols_hrrr_2026120214z_f02.bin",
-       "counts": {
-        "clear": 14147,
-        "stratiform": 8102,
-        "cumulus": 991,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 589
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.3,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.3,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.3,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.0,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.3,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f02.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.08,
-        "0": 4.79,
-        "-5": 5.46,
-        "-10": 6.09,
-        "-20": 7.34
-       }
-      },
-      {
-       "fh": 3,
-       "valid": "2026-12-02T17:00Z",
-       "valid_short": "17Z",
-       "valid_label": "17Z Wed 02 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f03.png",
-       "data": "data/cols_hrrr_2026120214z_f03.bin",
-       "counts": {
-        "clear": 13878,
-        "stratiform": 7526,
-        "cumulus": 838,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 1587
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.1,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.1,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.3,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.3,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.4,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.5,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.1,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f03.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.07,
-        "0": 4.8,
-        "-5": 5.47,
-        "-10": 6.11,
-        "-20": 7.39
-       }
-      },
-      {
-       "fh": 4,
-       "valid": "2026-12-02T18:00Z",
-       "valid_short": "18Z",
-       "valid_label": "18Z Wed 02 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f04.png",
-       "data": "data/cols_hrrr_2026120214z_f04.bin",
-       "counts": {
-        "clear": 13118,
-        "stratiform": 8499,
-        "cumulus": 685,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 1527
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.1,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.0,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.2,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.3,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.4,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.4,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.5,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.0,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.5,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f04.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 3.99,
-        "0": 4.79,
-        "-5": 5.5,
-        "-10": 6.17,
-        "-20": 7.5
-       }
-      },
-      {
-       "fh": 5,
-       "valid": "2026-12-02T19:00Z",
-       "valid_short": "19Z",
-       "valid_label": "19Z Wed 02 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f05.png",
-       "data": "data/cols_hrrr_2026120214z_f05.bin",
-       "counts": {
-        "clear": 12342,
-        "stratiform": 8807,
-        "cumulus": 951,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 1729
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.2,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.1,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.3,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.2,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.3,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.4,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.5,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.5,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.5,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 19.9,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "stratiform",
-         "top_kft": 0.6,
-         "top_c": 20.5,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f05.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 3.99,
-        "0": 4.74,
-        "-5": 5.46,
-        "-10": 6.15,
-        "-20": 7.48
-       }
-      },
-      {
-       "fh": 6,
-       "valid": "2026-12-02T20:00Z",
-       "valid_short": "20Z",
-       "valid_label": "20Z Wed 02 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f06.png",
-       "data": "data/cols_hrrr_2026120214z_f06.bin",
-       "counts": {
-        "clear": 12117,
-        "stratiform": 9348,
-        "cumulus": 919,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 1445
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.8,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.8,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.0,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.0,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.1,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.1,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.1,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 19.1,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f06.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.0,
-        "0": 4.73,
-        "-5": 5.43,
-        "-10": 6.13,
-        "-20": 7.5
-       }
-      },
-      {
-       "fh": 7,
-       "valid": "2026-12-02T21:00Z",
-       "valid_short": "21Z",
-       "valid_label": "21Z Wed 02 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f07.png",
-       "data": "data/cols_hrrr_2026120214z_f07.bin",
-       "counts": {
-        "clear": 13682,
-        "stratiform": 7431,
-        "cumulus": 1990,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 726
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.5,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.8,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.8,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.8,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.9,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.9,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.5,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f07.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.02,
-        "0": 4.76,
-        "-5": 5.47,
-        "-10": 6.18,
-        "-20": 7.53
-       }
-      },
-      {
-       "fh": 8,
-       "valid": "2026-12-02T22:00Z",
-       "valid_short": "22Z",
-       "valid_label": "22Z Wed 02 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f08.png",
-       "data": "data/cols_hrrr_2026120214z_f08.bin",
-       "counts": {
-        "clear": 14679,
-        "stratiform": 6272,
-        "cumulus": 2598,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 280
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.9,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "stratiform",
-         "top_kft": 2.0,
-         "top_c": 18.8,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.8,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f08.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.05,
-        "0": 4.79,
-        "-5": 5.49,
-        "-10": 6.19,
-        "-20": 7.55
-       }
-      },
-      {
-       "fh": 9,
-       "valid": "2026-12-02T23:00Z",
-       "valid_short": "23Z",
-       "valid_label": "23Z Wed 02 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f09.png",
-       "data": "data/cols_hrrr_2026120214z_f09.bin",
-       "counts": {
-        "clear": 16047,
-        "stratiform": 5642,
-        "cumulus": 2137,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 3
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f09.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.08,
-        "0": 4.82,
-        "-5": 5.5,
-        "-10": 6.19,
-        "-20": 7.57
-       }
-      },
-      {
-       "fh": 10,
-       "valid": "2026-12-03T00:00Z",
-       "valid_short": "00Z",
-       "valid_label": "00Z Thu 03 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f10.png",
-       "data": "data/cols_hrrr_2026120214z_f10.bin",
-       "counts": {
-        "clear": 17661,
-        "stratiform": 4621,
-        "cumulus": 1526,
-        "tcu": 0,
-        "anvil_att": 6,
-        "anvil_det": 0,
-        "cirrus": 15
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.4,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.4,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.4,
-         "iwp": 0.0,
-         "dbz": -6.1
-        },
-        "KXMR": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f10.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.06,
-        "0": 4.79,
-        "-5": 5.47,
-        "-10": 6.14,
-        "-20": 7.56
-       }
-      },
-      {
-       "fh": 11,
-       "valid": "2026-12-03T01:00Z",
-       "valid_short": "01Z",
-       "valid_label": "01Z Thu 03 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f11.png",
-       "data": "data/cols_hrrr_2026120214z_f11.bin",
-       "counts": {
-        "clear": 18152,
-        "stratiform": 4123,
-        "cumulus": 1526,
-        "tcu": 0,
-        "anvil_att": 11,
-        "anvil_det": 0,
-        "cirrus": 17
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.4,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.3,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.4,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.4,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.5,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.5,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.7,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.2,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 13.6,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f11.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.06,
-        "0": 4.79,
-        "-5": 5.47,
-        "-10": 6.14,
-        "-20": 7.57
-       }
-      },
-      {
-       "fh": 12,
-       "valid": "2026-12-03T02:00Z",
-       "valid_short": "02Z",
-       "valid_label": "02Z Thu 03 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f12.png",
-       "data": "data/cols_hrrr_2026120214z_f12.bin",
-       "counts": {
-        "clear": 18220,
-        "stratiform": 4550,
-        "cumulus": 1034,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 25
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.4,
-         "iwp": 0.0,
-         "dbz": 9.6
-        },
-        "LC-39B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": 17.2
-        },
-        "SLC-41": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "stratiform",
-         "top_kft": 3.6,
-         "top_c": 17.1,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f12.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.04,
-        "0": 4.77,
-        "-5": 5.44,
-        "-10": 6.1,
-        "-20": 7.55
-       }
-      },
-      {
-       "fh": 13,
-       "valid": "2026-12-03T03:00Z",
-       "valid_short": "03Z",
-       "valid_label": "03Z Thu 03 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f13.png",
-       "data": "data/cols_hrrr_2026120214z_f13.bin",
-       "counts": {
-        "clear": 18017,
-        "stratiform": 4855,
-        "cumulus": 889,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 68
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f13.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.01,
-        "0": 4.73,
-        "-5": 5.43,
-        "-10": 6.11,
-        "-20": 7.53
-       }
-      },
-      {
-       "fh": 14,
-       "valid": "2026-12-03T04:00Z",
-       "valid_short": "04Z",
-       "valid_label": "04Z Thu 03 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f14.png",
-       "data": "data/cols_hrrr_2026120214z_f14.bin",
-       "counts": {
-        "clear": 17481,
-        "stratiform": 5522,
-        "cumulus": 825,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 1
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f14.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.03,
-        "0": 4.78,
-        "-5": 5.48,
-        "-10": 6.13,
-        "-20": 7.5
-       }
-      },
-      {
-       "fh": 15,
-       "valid": "2026-12-03T05:00Z",
-       "valid_short": "05Z",
-       "valid_label": "05Z Thu 03 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f15.png",
-       "data": "data/cols_hrrr_2026120214z_f15.bin",
-       "counts": {
-        "clear": 17010,
-        "stratiform": 5769,
-        "cumulus": 924,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 126
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f15.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.03,
-        "0": 4.78,
-        "-5": 5.48,
-        "-10": 6.13,
-        "-20": 7.52
-       }
-      },
-      {
-       "fh": 16,
-       "valid": "2026-12-03T06:00Z",
-       "valid_short": "06Z",
-       "valid_label": "06Z Thu 03 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f16.png",
-       "data": "data/cols_hrrr_2026120214z_f16.bin",
-       "counts": {
-        "clear": 16150,
-        "stratiform": 6897,
-        "cumulus": 776,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 6
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f16.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 4.0,
-        "0": 4.75,
-        "-5": 5.47,
-        "-10": 6.14,
-        "-20": 7.54
-       }
-      },
-      {
-       "fh": 17,
-       "valid": "2026-12-03T07:00Z",
-       "valid_short": "07Z",
-       "valid_label": "07Z Thu 03 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f17.png",
-       "data": "data/cols_hrrr_2026120214z_f17.bin",
-       "counts": {
-        "clear": 15358,
-        "stratiform": 7376,
-        "cumulus": 992,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 103
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -1.2
-        },
-        "SLC-37B": {
-         "key": "stratiform",
-         "top_kft": 6.9,
-         "top_c": 11.8,
-         "iwp": 0.0,
-         "dbz": 15.2
-        },
-        "SLC-20": {
-         "key": "stratiform",
-         "top_kft": 6.9,
-         "top_c": 11.7,
-         "iwp": 0.0,
-         "dbz": 5.2
-        },
-        "LZ-1": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": 2.3
-        },
-        "SLC-36": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KXMR": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -9.2
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f17.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 3.98,
-        "0": 4.74,
-        "-5": 5.48,
-        "-10": 6.18,
-        "-20": 7.58
-       }
-      },
-      {
-       "fh": 18,
-       "valid": "2026-12-03T08:00Z",
-       "valid_short": "08Z",
-       "valid_label": "08Z Thu 03 Dec",
-       "image": "maps/cloudtype_hrrr_2026120214z_f18.png",
-       "data": "data/cols_hrrr_2026120214z_f18.bin",
-       "counts": {
-        "clear": 14849,
-        "stratiform": 7715,
-        "cumulus": 961,
-        "tcu": 0,
-        "anvil_att": 0,
-        "anvil_det": 0,
-        "cirrus": 304
-       },
-       "sites": {
-        "LC-39A": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LC-39B": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-41": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 14.0,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-40": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 14.0,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-37B": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 14.0,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-20": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 14.0,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "LZ-1": {
-         "key": "cumulus",
-         "top_kft": 2.1,
-         "top_c": 19.9,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-36": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "SLC-46": {
-         "key": "clear",
-         "top_kft": null,
-         "top_c": null,
-         "iwp": 0.0,
-         "dbz": -10.0
-        },
-        "KTTS": {
-         "key": "stratiform",
-         "top_kft": 5.2,
-         "top_c": 13.8,
-         "iwp": 0.0,
-         "dbz": -2.1
-        },
-        "KXMR": {
-         "key": "cumulus",
-         "top_kft": 5.2,
-         "top_c": 14.0,
-         "iwp": 0.0,
-         "dbz": -10.0
-        }
-       },
-       "xs": "xs/xs_hrrr_2026120214z_f18.xsz",
-       "xs_src": "diagnosed from rain, snow and graupel",
-       "iso": {
-        "5": 3.99,
-        "0": 4.74,
-        "-5": 5.49,
-        "-10": 6.21,
-        "-20": 7.59
-       }
-      }
-     ]
     }
    ]
   },
@@ -21158,7 +20738,7 @@
    ]
   }
  },
- "cycle": "20261202 19Z",
+ "cycle": "20261202 20Z",
  "domain": {
   "lat_min": 26.5,
   "lat_max": 30.5,
@@ -21306,21 +20886,6 @@
  "pov": {
   "frames": [
    {
-    "valid": "2026-12-02T16:00Z",
-    "valid_short": "16Z",
-    "valid_label": "16Z Wed 02 Dec",
-    "image": "pov/pov_20261202T1600Z.png",
-    "data": "pov/pov_20261202T1600Z.bin",
-    "members": [
-     "HRRR 15Z",
-     "HRRR 14Z"
-    ],
-    "by_model": {
-     "HRRR": 2
-    },
-    "mean_pov": 0.0
-   },
-   {
     "valid": "2026-12-02T17:00Z",
     "valid_short": "17Z",
     "valid_label": "17Z Wed 02 Dec",
@@ -21328,11 +20893,10 @@
     "data": "pov/pov_20261202T1700Z.bin",
     "members": [
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
-     "HRRR": 3
+     "HRRR": 2
     },
     "mean_pov": 0.0
    },
@@ -21345,11 +20909,10 @@
     "members": [
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
-     "HRRR": 4
+     "HRRR": 3
     },
     "mean_pov": 0.0
    },
@@ -21363,11 +20926,10 @@
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
-     "HRRR": 5
+     "HRRR": 4
     },
     "mean_pov": 0.0
    },
@@ -21382,13 +20944,12 @@
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
-     "HRRR": 6
+     "HRRR": 5
     },
-    "mean_pov": 0.12
+    "mean_pov": 0.14
    },
    {
     "valid": "2026-12-02T21:00Z",
@@ -21397,12 +20958,12 @@
     "image": "pov/pov_20261202T2100Z.png",
     "data": "pov/pov_20261202T2100Z.bin",
     "members": [
+     "HRRR 20Z",
      "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
      "HRRR": 6
@@ -21416,12 +20977,12 @@
     "image": "pov/pov_20261202T2200Z.png",
     "data": "pov/pov_20261202T2200Z.bin",
     "members": [
+     "HRRR 20Z",
      "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
      "HRRR": 6
@@ -21435,12 +20996,12 @@
     "image": "pov/pov_20261202T2300Z.png",
     "data": "pov/pov_20261202T2300Z.bin",
     "members": [
+     "HRRR 20Z",
      "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
      "HRRR": 6
@@ -21454,17 +21015,17 @@
     "image": "pov/pov_20261203T0000Z.png",
     "data": "pov/pov_20261203T0000Z.bin",
     "members": [
+     "HRRR 20Z",
      "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
      "HRRR": 6
     },
-    "mean_pov": 0.15
+    "mean_pov": 0.01
    },
    {
     "valid": "2026-12-03T01:00Z",
@@ -21477,13 +21038,12 @@
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
-     "HRRR": 6
+     "HRRR": 5
     },
-    "mean_pov": 0.22
+    "mean_pov": 0.23
    },
    {
     "valid": "2026-12-03T02:00Z",
@@ -21492,11 +21052,11 @@
     "image": "pov/pov_20261203T0200Z.png",
     "data": "pov/pov_20261203T0200Z.bin",
     "members": [
+     "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
      "HRRR": 5
@@ -21514,11 +21074,10 @@
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
-     "HRRR": 6
+     "HRRR": 5
     },
     "mean_pov": 0.0
    },
@@ -21533,11 +21092,10 @@
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
-     "HRRR": 6
+     "HRRR": 5
     },
     "mean_pov": 0.0
    },
@@ -21548,11 +21106,11 @@
     "image": "pov/pov_20261203T0500Z.png",
     "data": "pov/pov_20261203T0500Z.bin",
     "members": [
+     "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
      "HRRR": 5
@@ -21566,11 +21124,11 @@
     "image": "pov/pov_20261203T0600Z.png",
     "data": "pov/pov_20261203T0600Z.bin",
     "members": [
+     "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
      "HRRR": 5
@@ -21584,11 +21142,11 @@
     "image": "pov/pov_20261203T0700Z.png",
     "data": "pov/pov_20261203T0700Z.bin",
     "members": [
+     "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
      "HRRR": 5
@@ -21602,11 +21160,11 @@
     "image": "pov/pov_20261203T0800Z.png",
     "data": "pov/pov_20261203T0800Z.bin",
     "members": [
+     "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
-     "HRRR 15Z",
-     "HRRR 14Z"
+     "HRRR 15Z"
     ],
     "by_model": {
      "HRRR": 5
@@ -21620,15 +21178,16 @@
     "image": "pov/pov_20261203T0900Z.png",
     "data": "pov/pov_20261203T0900Z.bin",
     "members": [
+     "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z",
      "HRRR 15Z"
     ],
     "by_model": {
-     "HRRR": 4
+     "HRRR": 5
     },
-    "mean_pov": 0.64
+    "mean_pov": 0.57
    },
    {
     "valid": "2026-12-03T10:00Z",
@@ -21637,14 +21196,15 @@
     "image": "pov/pov_20261203T1000Z.png",
     "data": "pov/pov_20261203T1000Z.bin",
     "members": [
+     "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z",
      "HRRR 16Z"
     ],
     "by_model": {
-     "HRRR": 3
+     "HRRR": 4
     },
-    "mean_pov": 0.83
+    "mean_pov": 1.12
    },
    {
     "valid": "2026-12-03T11:00Z",
@@ -21653,13 +21213,44 @@
     "image": "pov/pov_20261203T1100Z.png",
     "data": "pov/pov_20261203T1100Z.bin",
     "members": [
+     "HRRR 19Z",
      "HRRR 18Z",
      "HRRR 17Z"
     ],
     "by_model": {
+     "HRRR": 3
+    },
+    "mean_pov": 1.36
+   },
+   {
+    "valid": "2026-12-03T12:00Z",
+    "valid_short": "12Z",
+    "valid_label": "12Z Thu 03 Dec",
+    "image": "pov/pov_20261203T1200Z.png",
+    "data": "pov/pov_20261203T1200Z.bin",
+    "members": [
+     "HRRR 19Z",
+     "HRRR 18Z"
+    ],
+    "by_model": {
      "HRRR": 2
     },
-    "mean_pov": 1.38
+    "mean_pov": 1.07
+   },
+   {
+    "valid": "2026-12-03T13:00Z",
+    "valid_short": "13Z",
+    "valid_label": "13Z Thu 03 Dec",
+    "image": "pov/pov_20261203T1300Z.png",
+    "data": "pov/pov_20261203T1300Z.bin",
+    "members": [
+     "HRRR 19Z",
+     "HRRR 18Z"
+    ],
+    "by_model": {
+     "HRRR": 2
+    },
+    "mean_pov": 1.09
    }
   ],
   "rules": [
@@ -21794,6 +21385,440 @@
  "slow_cursor": 0,
  "cycles": [
   {
+   "id": "2026120220",
+   "model": "hrrr",
+   "label": "20Z",
+   "date": "20261202",
+   "hour": "20",
+   "init": "2026-12-02T20:00Z",
+   "render_version": "2026.10.09-xs",
+   "run_h": 4,
+   "run_h_expected": 18,
+   "complete": false,
+   "frames": [
+    {
+     "fh": 1,
+     "valid": "2026-12-02T21:00Z",
+     "valid_short": "21Z",
+     "valid_label": "21Z Wed 02 Dec",
+     "image": "maps/cloudtype_hrrr_2026120220z_f01.png",
+     "data": "data/cols_hrrr_2026120220z_f01.bin",
+     "counts": {
+      "clear": 16931,
+      "stratiform": 6191,
+      "cumulus": 675,
+      "tcu": 0,
+      "anvil_att": 0,
+      "anvil_det": 0,
+      "cirrus": 32
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "stratiform",
+       "top_kft": 0.6,
+       "top_c": 20.2,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "stratiform",
+       "top_kft": 0.6,
+       "top_c": 20.1,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "cumulus",
+       "top_kft": 2.0,
+       "top_c": 19.3,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "stratiform",
+       "top_kft": 2.0,
+       "top_c": 19.4,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "stratiform",
+       "top_kft": 2.0,
+       "top_c": 19.4,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-20": {
+       "key": "stratiform",
+       "top_kft": 2.0,
+       "top_c": 19.4,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LZ-1": {
+       "key": "stratiform",
+       "top_kft": 2.0,
+       "top_c": 19.4,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "stratiform",
+       "top_kft": 0.6,
+       "top_c": 20.1,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120220z_f01.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 4.06,
+      "0": 4.81,
+      "-5": 5.52,
+      "-10": 6.21,
+      "-20": 7.5
+     }
+    },
+    {
+     "fh": 2,
+     "valid": "2026-12-02T22:00Z",
+     "valid_short": "22Z",
+     "valid_label": "22Z Wed 02 Dec",
+     "image": "maps/cloudtype_hrrr_2026120220z_f02.png",
+     "data": "data/cols_hrrr_2026120220z_f02.bin",
+     "counts": {
+      "clear": 17320,
+      "stratiform": 5530,
+      "cumulus": 979,
+      "tcu": 0,
+      "anvil_att": 0,
+      "anvil_det": 0,
+      "cirrus": 0
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "cumulus",
+       "top_kft": 3.6,
+       "top_c": 16.6,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "stratiform",
+       "top_kft": 3.6,
+       "top_c": 16.7,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "stratiform",
+       "top_kft": 0.6,
+       "top_c": 19.8,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "stratiform",
+       "top_kft": 0.6,
+       "top_c": 20.0,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-20": {
+       "key": "stratiform",
+       "top_kft": 0.6,
+       "top_c": 20.1,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LZ-1": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "stratiform",
+       "top_kft": 0.6,
+       "top_c": 19.3,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120220z_f02.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 4.06,
+      "0": 4.79,
+      "-5": 5.5,
+      "-10": 6.21,
+      "-20": 7.54
+     }
+    },
+    {
+     "fh": 3,
+     "valid": "2026-12-02T23:00Z",
+     "valid_short": "23Z",
+     "valid_label": "23Z Wed 02 Dec",
+     "image": "maps/cloudtype_hrrr_2026120220z_f03.png",
+     "data": "data/cols_hrrr_2026120220z_f03.bin",
+     "counts": {
+      "clear": 17597,
+      "stratiform": 5035,
+      "cumulus": 1191,
+      "tcu": 0,
+      "anvil_att": 0,
+      "anvil_det": 0,
+      "cirrus": 6
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-20": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LZ-1": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "stratiform",
+       "top_kft": 0.6,
+       "top_c": 19.3,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120220z_f03.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 3.99,
+      "0": 4.73,
+      "-5": 5.47,
+      "-10": 6.18,
+      "-20": 7.54
+     }
+    },
+    {
+     "fh": 4,
+     "valid": "2026-12-03T00:00Z",
+     "valid_short": "00Z",
+     "valid_label": "00Z Thu 03 Dec",
+     "image": "maps/cloudtype_hrrr_2026120220z_f04.png",
+     "data": "data/cols_hrrr_2026120220z_f04.bin",
+     "counts": {
+      "clear": 17967,
+      "stratiform": 4660,
+      "cumulus": 1202,
+      "tcu": 0,
+      "anvil_att": 0,
+      "anvil_det": 0,
+      "cirrus": 0
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-20": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LZ-1": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120220z_f04.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 4.02,
+      "0": 4.77,
+      "-5": 5.49,
+      "-10": 6.18,
+      "-20": 7.54
+     }
+    }
+   ]
+  },
+  {
    "id": "2026120219",
    "model": "hrrr",
    "label": "19Z",
@@ -21801,9 +21826,9 @@
    "hour": "19",
    "init": "2026-12-02T19:00Z",
    "render_version": "2026.10.09-xs",
-   "run_h": 8,
+   "run_h": 18,
    "run_h_expected": 18,
-   "complete": false,
+   "complete": true,
    "frames": [
     {
      "fh": 1,
@@ -22436,6 +22461,111 @@
      }
     },
     {
+     "fh": 7,
+     "valid": "2026-12-03T02:00Z",
+     "valid_short": "02Z",
+     "valid_label": "02Z Thu 03 Dec",
+     "image": "maps/cloudtype_hrrr_2026120219z_f07.png",
+     "data": "data/cols_hrrr_2026120219z_f07.bin",
+     "counts": {
+      "clear": 18188,
+      "stratiform": 4405,
+      "cumulus": 1236,
+      "tcu": 0,
+      "anvil_att": 0,
+      "anvil_det": 0,
+      "cirrus": 0
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "stratiform",
+       "top_kft": 2.1,
+       "top_c": 19.2,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-20": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LZ-1": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120219z_f07.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 4.08,
+      "0": 4.78,
+      "-5": 5.45,
+      "-10": 6.11,
+      "-20": 7.52
+     }
+    },
+    {
      "fh": 8,
      "valid": "2026-12-03T03:00Z",
      "valid_short": "03Z",
@@ -22643,6 +22773,951 @@
       "-5": 5.46,
       "-10": 6.12,
       "-20": 7.5
+     }
+    },
+    {
+     "fh": 10,
+     "valid": "2026-12-03T05:00Z",
+     "valid_short": "05Z",
+     "valid_label": "05Z Thu 03 Dec",
+     "image": "maps/cloudtype_hrrr_2026120219z_f10.png",
+     "data": "data/cols_hrrr_2026120219z_f10.bin",
+     "counts": {
+      "clear": 17492,
+      "stratiform": 5411,
+      "cumulus": 889,
+      "tcu": 0,
+      "anvil_att": 0,
+      "anvil_det": 0,
+      "cirrus": 37
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-20": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LZ-1": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120219z_f10.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 4.07,
+      "0": 4.77,
+      "-5": 5.47,
+      "-10": 6.13,
+      "-20": 7.52
+     }
+    },
+    {
+     "fh": 11,
+     "valid": "2026-12-03T06:00Z",
+     "valid_short": "06Z",
+     "valid_label": "06Z Thu 03 Dec",
+     "image": "maps/cloudtype_hrrr_2026120219z_f11.png",
+     "data": "data/cols_hrrr_2026120219z_f11.bin",
+     "counts": {
+      "clear": 17006,
+      "stratiform": 5887,
+      "cumulus": 805,
+      "tcu": 0,
+      "anvil_att": 0,
+      "anvil_det": 0,
+      "cirrus": 131
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-20": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LZ-1": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120219z_f11.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 4.04,
+      "0": 4.76,
+      "-5": 5.45,
+      "-10": 6.12,
+      "-20": 7.52
+     }
+    },
+    {
+     "fh": 12,
+     "valid": "2026-12-03T07:00Z",
+     "valid_short": "07Z",
+     "valid_label": "07Z Thu 03 Dec",
+     "image": "maps/cloudtype_hrrr_2026120219z_f12.png",
+     "data": "data/cols_hrrr_2026120219z_f12.bin",
+     "counts": {
+      "clear": 16452,
+      "stratiform": 5718,
+      "cumulus": 1406,
+      "tcu": 0,
+      "anvil_att": 0,
+      "anvil_det": 0,
+      "cirrus": 253
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-20": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LZ-1": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120219z_f12.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 4.0,
+      "0": 4.73,
+      "-5": 5.45,
+      "-10": 6.13,
+      "-20": 7.52
+     }
+    },
+    {
+     "fh": 13,
+     "valid": "2026-12-03T08:00Z",
+     "valid_short": "08Z",
+     "valid_label": "08Z Thu 03 Dec",
+     "image": "maps/cloudtype_hrrr_2026120219z_f13.png",
+     "data": "data/cols_hrrr_2026120219z_f13.bin",
+     "counts": {
+      "clear": 15741,
+      "stratiform": 5685,
+      "cumulus": 1588,
+      "tcu": 0,
+      "anvil_att": 0,
+      "anvil_det": 0,
+      "cirrus": 815
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-20": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LZ-1": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120219z_f13.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 4.0,
+      "0": 4.73,
+      "-5": 5.45,
+      "-10": 6.14,
+      "-20": 7.52
+     }
+    },
+    {
+     "fh": 14,
+     "valid": "2026-12-03T09:00Z",
+     "valid_short": "09Z",
+     "valid_label": "09Z Thu 03 Dec",
+     "image": "maps/cloudtype_hrrr_2026120219z_f14.png",
+     "data": "data/cols_hrrr_2026120219z_f14.bin",
+     "counts": {
+      "clear": 15250,
+      "stratiform": 6041,
+      "cumulus": 1364,
+      "tcu": 0,
+      "anvil_att": 0,
+      "anvil_det": 0,
+      "cirrus": 1174
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "cumulus",
+       "top_kft": 5.2,
+       "top_c": 14.2,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.2,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "cumulus",
+       "top_kft": 5.2,
+       "top_c": 14.2,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "cumulus",
+       "top_kft": 5.2,
+       "top_c": 14.2,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "cumulus",
+       "top_kft": 5.2,
+       "top_c": 14.2,
+       "iwp": 0.0,
+       "dbz": -5.4
+      },
+      "SLC-20": {
+       "key": "cumulus",
+       "top_kft": 6.9,
+       "top_c": 11.7,
+       "iwp": 0.0,
+       "dbz": 15.4
+      },
+      "LZ-1": {
+       "key": "cumulus",
+       "top_kft": 8.6,
+       "top_c": 10.7,
+       "iwp": 0.0,
+       "dbz": 19.9
+      },
+      "SLC-36": {
+       "key": "cumulus",
+       "top_kft": 8.6,
+       "top_c": 10.7,
+       "iwp": 0.0,
+       "dbz": 24.8
+      },
+      "SLC-46": {
+       "key": "cumulus",
+       "top_kft": 8.6,
+       "top_c": 10.7,
+       "iwp": 0.0,
+       "dbz": 24.8
+      },
+      "KTTS": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.3,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "cumulus",
+       "top_kft": 8.6,
+       "top_c": 10.7,
+       "iwp": 0.0,
+       "dbz": 22.9
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120219z_f14.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 4.03,
+      "0": 4.73,
+      "-5": 5.46,
+      "-10": 6.15,
+      "-20": 7.48
+     }
+    },
+    {
+     "fh": 15,
+     "valid": "2026-12-03T10:00Z",
+     "valid_short": "10Z",
+     "valid_label": "10Z Thu 03 Dec",
+     "image": "maps/cloudtype_hrrr_2026120219z_f15.png",
+     "data": "data/cols_hrrr_2026120219z_f15.bin",
+     "counts": {
+      "clear": 15067,
+      "stratiform": 6674,
+      "cumulus": 1035,
+      "tcu": 1,
+      "anvil_att": 118,
+      "anvil_det": 0,
+      "cirrus": 934
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.0,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "stratiform",
+       "top_kft": 6.9,
+       "top_c": 11.7,
+       "iwp": 0.0,
+       "dbz": -0.1
+      },
+      "SLC-40": {
+       "key": "stratiform",
+       "top_kft": 6.9,
+       "top_c": 11.7,
+       "iwp": 0.0,
+       "dbz": 5.8
+      },
+      "SLC-37B": {
+       "key": "stratiform",
+       "top_kft": 6.9,
+       "top_c": 11.7,
+       "iwp": 0.0,
+       "dbz": -3.1
+      },
+      "SLC-20": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.2,
+       "iwp": 0.0,
+       "dbz": -9.5
+      },
+      "LZ-1": {
+       "key": "stratiform",
+       "top_kft": 6.9,
+       "top_c": 11.7,
+       "iwp": 0.0,
+       "dbz": -5.2
+      },
+      "SLC-36": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120219z_f15.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 4.01,
+      "0": 4.74,
+      "-5": 5.48,
+      "-10": 6.17,
+      "-20": 7.52
+     }
+    },
+    {
+     "fh": 16,
+     "valid": "2026-12-03T11:00Z",
+     "valid_short": "11Z",
+     "valid_label": "11Z Thu 03 Dec",
+     "image": "maps/cloudtype_hrrr_2026120219z_f16.png",
+     "data": "data/cols_hrrr_2026120219z_f16.bin",
+     "counts": {
+      "clear": 14411,
+      "stratiform": 7039,
+      "cumulus": 1497,
+      "tcu": 0,
+      "anvil_att": 146,
+      "anvil_det": 6,
+      "cirrus": 730
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -9.9
+      },
+      "SLC-41": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-20": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LZ-1": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 13.9,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.1,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120219z_f16.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 3.97,
+      "0": 4.73,
+      "-5": 5.48,
+      "-10": 6.18,
+      "-20": 7.54
+     }
+    },
+    {
+     "fh": 17,
+     "valid": "2026-12-03T12:00Z",
+     "valid_short": "12Z",
+     "valid_label": "12Z Thu 03 Dec",
+     "image": "maps/cloudtype_hrrr_2026120219z_f17.png",
+     "data": "data/cols_hrrr_2026120219z_f17.bin",
+     "counts": {
+      "clear": 15149,
+      "stratiform": 6924,
+      "cumulus": 1216,
+      "tcu": 0,
+      "anvil_att": 0,
+      "anvil_det": 0,
+      "cirrus": 540
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.0,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-20": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.1,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LZ-1": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.1,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.1,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.1,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.1,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120219z_f17.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 3.97,
+      "0": 4.74,
+      "-5": 5.49,
+      "-10": 6.19,
+      "-20": 7.55
+     }
+    },
+    {
+     "fh": 18,
+     "valid": "2026-12-03T13:00Z",
+     "valid_short": "13Z",
+     "valid_label": "13Z Thu 03 Dec",
+     "image": "maps/cloudtype_hrrr_2026120219z_f18.png",
+     "data": "data/cols_hrrr_2026120219z_f18.bin",
+     "counts": {
+      "clear": 14723,
+      "stratiform": 6659,
+      "cumulus": 1369,
+      "tcu": 4,
+      "anvil_att": 22,
+      "anvil_det": 0,
+      "cirrus": 1052
+     },
+     "sites": {
+      "LC-39A": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "LC-39B": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 14.0,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-41": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-40": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-37B": {
+       "key": "clear",
+       "top_kft": null,
+       "top_c": null,
+       "iwp": 0.0,
+       "dbz": 5.8
+      },
+      "SLC-20": {
+       "key": "cumulus",
+       "top_kft": 5.2,
+       "top_c": 14.2,
+       "iwp": 0.0,
+       "dbz": 3.2
+      },
+      "LZ-1": {
+       "key": "cumulus",
+       "top_kft": 5.2,
+       "top_c": 14.2,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-36": {
+       "key": "cumulus",
+       "top_kft": 5.2,
+       "top_c": 14.2,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "SLC-46": {
+       "key": "cumulus",
+       "top_kft": 5.2,
+       "top_c": 14.2,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KTTS": {
+       "key": "stratiform",
+       "top_kft": 5.2,
+       "top_c": 13.9,
+       "iwp": 0.0,
+       "dbz": -10.0
+      },
+      "KXMR": {
+       "key": "cumulus",
+       "top_kft": 5.2,
+       "top_c": 14.2,
+       "iwp": 0.0,
+       "dbz": -10.0
+      }
+     },
+     "xs": "xs/xs_hrrr_2026120219z_f18.xsz",
+     "xs_src": "diagnosed from rain, snow and graupel",
+     "iso": {
+      "5": 3.9,
+      "0": 4.78,
+      "-5": 5.52,
+      "-10": 6.2,
+      "-20": 7.57
      }
     }
    ]
@@ -33412,2046 +34487,142 @@
      }
     }
    ]
-  },
-  {
-   "id": "2026120214",
-   "model": "hrrr",
-   "label": "14Z",
-   "date": "20261202",
-   "hour": "14",
-   "init": "2026-12-02T14:00Z",
-   "render_version": "2026.10.09-xs",
-   "run_h": 18,
-   "run_h_expected": 18,
-   "complete": true,
-   "frames": [
-    {
-     "fh": 1,
-     "valid": "2026-12-02T15:00Z",
-     "valid_short": "15Z",
-     "valid_label": "15Z Wed 02 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f01.png",
-     "data": "data/cols_hrrr_2026120214z_f01.bin",
-     "counts": {
-      "clear": 13709,
-      "stratiform": 8763,
-      "cumulus": 1357,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 0
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.8,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.9,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.8,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "stratiform",
-       "top_kft": 0.5,
-       "top_c": 20.4,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "stratiform",
-       "top_kft": 0.5,
-       "top_c": 20.4,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 19.8,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "stratiform",
-       "top_kft": 0.5,
-       "top_c": 20.3,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f01.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.06,
-      "0": 4.76,
-      "-5": 5.44,
-      "-10": 6.08,
-      "-20": 7.29
-     }
-    },
-    {
-     "fh": 2,
-     "valid": "2026-12-02T16:00Z",
-     "valid_short": "16Z",
-     "valid_label": "16Z Wed 02 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f02.png",
-     "data": "data/cols_hrrr_2026120214z_f02.bin",
-     "counts": {
-      "clear": 14147,
-      "stratiform": 8102,
-      "cumulus": 991,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 589
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.3,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.3,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.3,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.0,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.3,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f02.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.08,
-      "0": 4.79,
-      "-5": 5.46,
-      "-10": 6.09,
-      "-20": 7.34
-     }
-    },
-    {
-     "fh": 3,
-     "valid": "2026-12-02T17:00Z",
-     "valid_short": "17Z",
-     "valid_label": "17Z Wed 02 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f03.png",
-     "data": "data/cols_hrrr_2026120214z_f03.bin",
-     "counts": {
-      "clear": 13878,
-      "stratiform": 7526,
-      "cumulus": 838,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 1587
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.1,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.1,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.3,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.3,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.4,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.5,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.1,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f03.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.07,
-      "0": 4.8,
-      "-5": 5.47,
-      "-10": 6.11,
-      "-20": 7.39
-     }
-    },
-    {
-     "fh": 4,
-     "valid": "2026-12-02T18:00Z",
-     "valid_short": "18Z",
-     "valid_label": "18Z Wed 02 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f04.png",
-     "data": "data/cols_hrrr_2026120214z_f04.bin",
-     "counts": {
-      "clear": 13118,
-      "stratiform": 8499,
-      "cumulus": 685,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 1527
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.1,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.0,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.2,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.3,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.4,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.4,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.5,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.0,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.5,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f04.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 3.99,
-      "0": 4.79,
-      "-5": 5.5,
-      "-10": 6.17,
-      "-20": 7.5
-     }
-    },
-    {
-     "fh": 5,
-     "valid": "2026-12-02T19:00Z",
-     "valid_short": "19Z",
-     "valid_label": "19Z Wed 02 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f05.png",
-     "data": "data/cols_hrrr_2026120214z_f05.bin",
-     "counts": {
-      "clear": 12342,
-      "stratiform": 8807,
-      "cumulus": 951,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 1729
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.2,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.1,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.3,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.2,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.3,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.4,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.5,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.5,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.5,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 19.9,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "stratiform",
-       "top_kft": 0.6,
-       "top_c": 20.5,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f05.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 3.99,
-      "0": 4.74,
-      "-5": 5.46,
-      "-10": 6.15,
-      "-20": 7.48
-     }
-    },
-    {
-     "fh": 6,
-     "valid": "2026-12-02T20:00Z",
-     "valid_short": "20Z",
-     "valid_label": "20Z Wed 02 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f06.png",
-     "data": "data/cols_hrrr_2026120214z_f06.bin",
-     "counts": {
-      "clear": 12117,
-      "stratiform": 9348,
-      "cumulus": 919,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 1445
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.8,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.8,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.0,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.0,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.1,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.1,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.1,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 19.1,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f06.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.0,
-      "0": 4.73,
-      "-5": 5.43,
-      "-10": 6.13,
-      "-20": 7.5
-     }
-    },
-    {
-     "fh": 7,
-     "valid": "2026-12-02T21:00Z",
-     "valid_short": "21Z",
-     "valid_label": "21Z Wed 02 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f07.png",
-     "data": "data/cols_hrrr_2026120214z_f07.bin",
-     "counts": {
-      "clear": 13682,
-      "stratiform": 7431,
-      "cumulus": 1990,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 726
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.5,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.8,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.8,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.8,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.9,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.9,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.5,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f07.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.02,
-      "0": 4.76,
-      "-5": 5.47,
-      "-10": 6.18,
-      "-20": 7.53
-     }
-    },
-    {
-     "fh": 8,
-     "valid": "2026-12-02T22:00Z",
-     "valid_short": "22Z",
-     "valid_label": "22Z Wed 02 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f08.png",
-     "data": "data/cols_hrrr_2026120214z_f08.bin",
-     "counts": {
-      "clear": 14679,
-      "stratiform": 6272,
-      "cumulus": 2598,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 280
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.9,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "stratiform",
-       "top_kft": 2.0,
-       "top_c": 18.8,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.8,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f08.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.05,
-      "0": 4.79,
-      "-5": 5.49,
-      "-10": 6.19,
-      "-20": 7.55
-     }
-    },
-    {
-     "fh": 9,
-     "valid": "2026-12-02T23:00Z",
-     "valid_short": "23Z",
-     "valid_label": "23Z Wed 02 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f09.png",
-     "data": "data/cols_hrrr_2026120214z_f09.bin",
-     "counts": {
-      "clear": 16047,
-      "stratiform": 5642,
-      "cumulus": 2137,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 3
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f09.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.08,
-      "0": 4.82,
-      "-5": 5.5,
-      "-10": 6.19,
-      "-20": 7.57
-     }
-    },
-    {
-     "fh": 10,
-     "valid": "2026-12-03T00:00Z",
-     "valid_short": "00Z",
-     "valid_label": "00Z Thu 03 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f10.png",
-     "data": "data/cols_hrrr_2026120214z_f10.bin",
-     "counts": {
-      "clear": 17661,
-      "stratiform": 4621,
-      "cumulus": 1526,
-      "tcu": 0,
-      "anvil_att": 6,
-      "anvil_det": 0,
-      "cirrus": 15
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.4,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.4,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.4,
-       "iwp": 0.0,
-       "dbz": -6.1
-      },
-      "KXMR": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f10.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.06,
-      "0": 4.79,
-      "-5": 5.47,
-      "-10": 6.14,
-      "-20": 7.56
-     }
-    },
-    {
-     "fh": 11,
-     "valid": "2026-12-03T01:00Z",
-     "valid_short": "01Z",
-     "valid_label": "01Z Thu 03 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f11.png",
-     "data": "data/cols_hrrr_2026120214z_f11.bin",
-     "counts": {
-      "clear": 18152,
-      "stratiform": 4123,
-      "cumulus": 1526,
-      "tcu": 0,
-      "anvil_att": 11,
-      "anvil_det": 0,
-      "cirrus": 17
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.4,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.3,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.4,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.4,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.5,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.5,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.7,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.2,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 13.6,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f11.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.06,
-      "0": 4.79,
-      "-5": 5.47,
-      "-10": 6.14,
-      "-20": 7.57
-     }
-    },
-    {
-     "fh": 12,
-     "valid": "2026-12-03T02:00Z",
-     "valid_short": "02Z",
-     "valid_label": "02Z Thu 03 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f12.png",
-     "data": "data/cols_hrrr_2026120214z_f12.bin",
-     "counts": {
-      "clear": 18220,
-      "stratiform": 4550,
-      "cumulus": 1034,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 25
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.4,
-       "iwp": 0.0,
-       "dbz": 9.6
-      },
-      "LC-39B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": 17.2
-      },
-      "SLC-41": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "stratiform",
-       "top_kft": 3.6,
-       "top_c": 17.1,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f12.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.04,
-      "0": 4.77,
-      "-5": 5.44,
-      "-10": 6.1,
-      "-20": 7.55
-     }
-    },
-    {
-     "fh": 13,
-     "valid": "2026-12-03T03:00Z",
-     "valid_short": "03Z",
-     "valid_label": "03Z Thu 03 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f13.png",
-     "data": "data/cols_hrrr_2026120214z_f13.bin",
-     "counts": {
-      "clear": 18017,
-      "stratiform": 4855,
-      "cumulus": 889,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 68
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f13.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.01,
-      "0": 4.73,
-      "-5": 5.43,
-      "-10": 6.11,
-      "-20": 7.53
-     }
-    },
-    {
-     "fh": 14,
-     "valid": "2026-12-03T04:00Z",
-     "valid_short": "04Z",
-     "valid_label": "04Z Thu 03 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f14.png",
-     "data": "data/cols_hrrr_2026120214z_f14.bin",
-     "counts": {
-      "clear": 17481,
-      "stratiform": 5522,
-      "cumulus": 825,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 1
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f14.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.03,
-      "0": 4.78,
-      "-5": 5.48,
-      "-10": 6.13,
-      "-20": 7.5
-     }
-    },
-    {
-     "fh": 15,
-     "valid": "2026-12-03T05:00Z",
-     "valid_short": "05Z",
-     "valid_label": "05Z Thu 03 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f15.png",
-     "data": "data/cols_hrrr_2026120214z_f15.bin",
-     "counts": {
-      "clear": 17010,
-      "stratiform": 5769,
-      "cumulus": 924,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 126
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f15.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.03,
-      "0": 4.78,
-      "-5": 5.48,
-      "-10": 6.13,
-      "-20": 7.52
-     }
-    },
-    {
-     "fh": 16,
-     "valid": "2026-12-03T06:00Z",
-     "valid_short": "06Z",
-     "valid_label": "06Z Thu 03 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f16.png",
-     "data": "data/cols_hrrr_2026120214z_f16.bin",
-     "counts": {
-      "clear": 16150,
-      "stratiform": 6897,
-      "cumulus": 776,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 6
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f16.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 4.0,
-      "0": 4.75,
-      "-5": 5.47,
-      "-10": 6.14,
-      "-20": 7.54
-     }
-    },
-    {
-     "fh": 17,
-     "valid": "2026-12-03T07:00Z",
-     "valid_short": "07Z",
-     "valid_label": "07Z Thu 03 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f17.png",
-     "data": "data/cols_hrrr_2026120214z_f17.bin",
-     "counts": {
-      "clear": 15358,
-      "stratiform": 7376,
-      "cumulus": 992,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 103
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -1.2
-      },
-      "SLC-37B": {
-       "key": "stratiform",
-       "top_kft": 6.9,
-       "top_c": 11.8,
-       "iwp": 0.0,
-       "dbz": 15.2
-      },
-      "SLC-20": {
-       "key": "stratiform",
-       "top_kft": 6.9,
-       "top_c": 11.7,
-       "iwp": 0.0,
-       "dbz": 5.2
-      },
-      "LZ-1": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": 2.3
-      },
-      "SLC-36": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KXMR": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -9.2
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f17.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 3.98,
-      "0": 4.74,
-      "-5": 5.48,
-      "-10": 6.18,
-      "-20": 7.58
-     }
-    },
-    {
-     "fh": 18,
-     "valid": "2026-12-03T08:00Z",
-     "valid_short": "08Z",
-     "valid_label": "08Z Thu 03 Dec",
-     "image": "maps/cloudtype_hrrr_2026120214z_f18.png",
-     "data": "data/cols_hrrr_2026120214z_f18.bin",
-     "counts": {
-      "clear": 14849,
-      "stratiform": 7715,
-      "cumulus": 961,
-      "tcu": 0,
-      "anvil_att": 0,
-      "anvil_det": 0,
-      "cirrus": 304
-     },
-     "sites": {
-      "LC-39A": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LC-39B": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-41": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 14.0,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-40": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 14.0,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-37B": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 14.0,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-20": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 14.0,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "LZ-1": {
-       "key": "cumulus",
-       "top_kft": 2.1,
-       "top_c": 19.9,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-36": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "SLC-46": {
-       "key": "clear",
-       "top_kft": null,
-       "top_c": null,
-       "iwp": 0.0,
-       "dbz": -10.0
-      },
-      "KTTS": {
-       "key": "stratiform",
-       "top_kft": 5.2,
-       "top_c": 13.8,
-       "iwp": 0.0,
-       "dbz": -2.1
-      },
-      "KXMR": {
-       "key": "cumulus",
-       "top_kft": 5.2,
-       "top_c": 14.0,
-       "iwp": 0.0,
-       "dbz": -10.0
-      }
-     },
-     "xs": "xs/xs_hrrr_2026120214z_f18.xsz",
-     "xs_src": "diagnosed from rain, snow and graupel",
-     "iso": {
-      "5": 3.99,
-      "0": 4.74,
-      "-5": 5.49,
-      "-10": 6.21,
-      "-20": 7.59
-     }
-    }
-   ]
   }
  ],
  "frames": [
   {
    "fh": 1,
-   "valid": "2026-12-02T20:00Z",
-   "valid_short": "20Z",
-   "valid_label": "20Z Wed 02 Dec",
-   "image": "maps/cloudtype_hrrr_2026120219z_f01.png",
-   "data": "data/cols_hrrr_2026120219z_f01.bin",
+   "valid": "2026-12-02T21:00Z",
+   "valid_short": "21Z",
+   "valid_label": "21Z Wed 02 Dec",
+   "image": "maps/cloudtype_hrrr_2026120220z_f01.png",
+   "data": "data/cols_hrrr_2026120220z_f01.bin",
    "counts": {
-    "clear": 15418,
-    "stratiform": 7232,
-    "cumulus": 1136,
+    "clear": 16931,
+    "stratiform": 6191,
+    "cumulus": 675,
     "tcu": 0,
     "anvil_att": 0,
     "anvil_det": 0,
-    "cirrus": 43
+    "cirrus": 32
    },
    "sites": {
     "LC-39A": {
-     "key": "cumulus",
-     "top_kft": 5.2,
-     "top_c": 13.8,
+     "key": "stratiform",
+     "top_kft": 0.6,
+     "top_c": 20.2,
      "iwp": 0.0,
      "dbz": -10.0
     },
     "LC-39B": {
-     "key": "cumulus",
-     "top_kft": 5.2,
-     "top_c": 13.8,
+     "key": "stratiform",
+     "top_kft": 0.6,
+     "top_c": 20.1,
      "iwp": 0.0,
      "dbz": -10.0
     },
     "SLC-41": {
      "key": "cumulus",
-     "top_kft": 5.2,
-     "top_c": 13.8,
+     "top_kft": 2.0,
+     "top_c": 19.3,
      "iwp": 0.0,
      "dbz": -10.0
     },
     "SLC-40": {
-     "key": "cumulus",
-     "top_kft": 5.2,
-     "top_c": 13.8,
+     "key": "stratiform",
+     "top_kft": 2.0,
+     "top_c": 19.4,
      "iwp": 0.0,
      "dbz": -10.0
     },
     "SLC-37B": {
-     "key": "cumulus",
-     "top_kft": 0.6,
-     "top_c": 20.6,
+     "key": "stratiform",
+     "top_kft": 2.0,
+     "top_c": 19.4,
      "iwp": 0.0,
      "dbz": -10.0
     },
     "SLC-20": {
      "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 13.9,
+     "top_kft": 2.0,
+     "top_c": 19.4,
      "iwp": 0.0,
      "dbz": -10.0
     },
     "LZ-1": {
      "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 13.9,
+     "top_kft": 2.0,
+     "top_c": 19.4,
      "iwp": 0.0,
      "dbz": -10.0
     },
     "SLC-36": {
-     "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 14.0,
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
      "iwp": 0.0,
      "dbz": -10.0
     },
     "SLC-46": {
-     "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 14.0,
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
      "iwp": 0.0,
      "dbz": -10.0
     },
     "KTTS": {
      "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 13.8,
+     "top_kft": 0.6,
+     "top_c": 20.1,
      "iwp": 0.0,
      "dbz": -10.0
     },
     "KXMR": {
-     "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 13.9,
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
      "iwp": 0.0,
      "dbz": -10.0
     }
    },
-   "xs": "xs/xs_hrrr_2026120219z_f01.xsz",
+   "xs": "xs/xs_hrrr_2026120220z_f01.xsz",
    "xs_src": "diagnosed from rain, snow and graupel",
    "iso": {
-    "5": 4.02,
-    "0": 4.74,
-    "-5": 5.44,
-    "-10": 6.12,
-    "-20": 7.41
+    "5": 4.06,
+    "0": 4.81,
+    "-5": 5.52,
+    "-10": 6.21,
+    "-20": 7.5
    }
   },
   {
    "fh": 2,
-   "valid": "2026-12-02T21:00Z",
-   "valid_short": "21Z",
-   "valid_label": "21Z Wed 02 Dec",
-   "image": "maps/cloudtype_hrrr_2026120219z_f02.png",
-   "data": "data/cols_hrrr_2026120219z_f02.bin",
+   "valid": "2026-12-02T22:00Z",
+   "valid_short": "22Z",
+   "valid_label": "22Z Wed 02 Dec",
+   "image": "maps/cloudtype_hrrr_2026120220z_f02.png",
+   "data": "data/cols_hrrr_2026120220z_f02.bin",
    "counts": {
-    "clear": 16104,
-    "stratiform": 6206,
-    "cumulus": 1271,
+    "clear": 17320,
+    "stratiform": 5530,
+    "cumulus": 979,
     "tcu": 0,
     "anvil_att": 0,
     "anvil_det": 0,
-    "cirrus": 248
+    "cirrus": 0
    },
    "sites": {
     "LC-39A": {
      "key": "cumulus",
-     "top_kft": 5.2,
-     "top_c": 13.7,
+     "top_kft": 3.6,
+     "top_c": 16.6,
      "iwp": 0.0,
      "dbz": -10.0
     },
     "LC-39B": {
-     "key": "cumulus",
-     "top_kft": 5.2,
-     "top_c": 13.7,
+     "key": "stratiform",
+     "top_kft": 3.6,
+     "top_c": 16.7,
      "iwp": 0.0,
      "dbz": -10.0
     },
@@ -35463,23 +34634,23 @@
      "dbz": -10.0
     },
     "SLC-40": {
-     "key": "cumulus",
+     "key": "stratiform",
+     "top_kft": 0.6,
+     "top_c": 19.8,
+     "iwp": 0.0,
+     "dbz": -10.0
+    },
+    "SLC-37B": {
+     "key": "stratiform",
      "top_kft": 0.6,
      "top_c": 20.0,
      "iwp": 0.0,
      "dbz": -10.0
     },
-    "SLC-37B": {
-     "key": "cumulus",
-     "top_kft": 5.2,
-     "top_c": 13.8,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
     "SLC-20": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
+     "key": "stratiform",
+     "top_kft": 0.6,
+     "top_c": 20.1,
      "iwp": 0.0,
      "dbz": -10.0
     },
@@ -35506,10 +34677,10 @@
     },
     "KTTS": {
      "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 13.8,
+     "top_kft": 0.6,
+     "top_c": 19.3,
      "iwp": 0.0,
-     "dbz": -0.1
+     "dbz": -10.0
     },
     "KXMR": {
      "key": "clear",
@@ -35519,447 +34690,132 @@
      "dbz": -10.0
     }
    },
-   "xs": "xs/xs_hrrr_2026120219z_f02.xsz",
+   "xs": "xs/xs_hrrr_2026120220z_f02.xsz",
    "xs_src": "diagnosed from rain, snow and graupel",
    "iso": {
-    "5": 4.07,
-    "0": 4.8,
-    "-5": 5.51,
-    "-10": 6.2,
-    "-20": 7.49
-   }
-  },
-  {
-   "fh": 3,
-   "valid": "2026-12-02T22:00Z",
-   "valid_short": "22Z",
-   "valid_label": "22Z Wed 02 Dec",
-   "image": "maps/cloudtype_hrrr_2026120219z_f03.png",
-   "data": "data/cols_hrrr_2026120219z_f03.bin",
-   "counts": {
-    "clear": 15973,
-    "stratiform": 6075,
-    "cumulus": 1583,
-    "tcu": 0,
-    "anvil_att": 0,
-    "anvil_det": 0,
-    "cirrus": 198
-   },
-   "sites": {
-    "LC-39A": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "LC-39B": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-41": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-40": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-37B": {
-     "key": "stratiform",
-     "top_kft": 2.0,
-     "top_c": 19.4,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-20": {
-     "key": "stratiform",
-     "top_kft": 2.0,
-     "top_c": 19.4,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "LZ-1": {
-     "key": "stratiform",
-     "top_kft": 0.6,
-     "top_c": 20.1,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-36": {
-     "key": "stratiform",
-     "top_kft": 0.6,
-     "top_c": 20.1,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-46": {
-     "key": "stratiform",
-     "top_kft": 0.6,
-     "top_c": 20.1,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "KTTS": {
-     "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 13.6,
-     "iwp": 0.0,
-     "dbz": -2.4
-    },
-    "KXMR": {
-     "key": "stratiform",
-     "top_kft": 2.0,
-     "top_c": 19.4,
-     "iwp": 0.0,
-     "dbz": -10.0
-    }
-   },
-   "xs": "xs/xs_hrrr_2026120219z_f03.xsz",
-   "xs_src": "diagnosed from rain, snow and graupel",
-   "iso": {
-    "5": 4.04,
-    "0": 4.78,
+    "5": 4.06,
+    "0": 4.79,
     "-5": 5.5,
-    "-10": 6.2,
-    "-20": 7.53
-   }
-  },
-  {
-   "fh": 4,
-   "valid": "2026-12-02T23:00Z",
-   "valid_short": "23Z",
-   "valid_label": "23Z Wed 02 Dec",
-   "image": "maps/cloudtype_hrrr_2026120219z_f04.png",
-   "data": "data/cols_hrrr_2026120219z_f04.bin",
-   "counts": {
-    "clear": 17014,
-    "stratiform": 5225,
-    "cumulus": 1590,
-    "tcu": 0,
-    "anvil_att": 0,
-    "anvil_det": 0,
-    "cirrus": 0
-   },
-   "sites": {
-    "LC-39A": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "LC-39B": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-41": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-40": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-37B": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-20": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "LZ-1": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-36": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-46": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "KTTS": {
-     "key": "stratiform",
-     "top_kft": 0.6,
-     "top_c": 19.5,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "KXMR": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    }
-   },
-   "xs": "xs/xs_hrrr_2026120219z_f04.xsz",
-   "xs_src": "diagnosed from rain, snow and graupel",
-   "iso": {
-    "5": 3.98,
-    "0": 4.73,
-    "-5": 5.46,
-    "-10": 6.18,
-    "-20": 7.55
-   }
-  },
-  {
-   "fh": 5,
-   "valid": "2026-12-03T00:00Z",
-   "valid_short": "00Z",
-   "valid_label": "00Z Thu 03 Dec",
-   "image": "maps/cloudtype_hrrr_2026120219z_f05.png",
-   "data": "data/cols_hrrr_2026120219z_f05.bin",
-   "counts": {
-    "clear": 17451,
-    "stratiform": 5131,
-    "cumulus": 1247,
-    "tcu": 0,
-    "anvil_att": 0,
-    "anvil_det": 0,
-    "cirrus": 0
-   },
-   "sites": {
-    "LC-39A": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "LC-39B": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-41": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-40": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-37B": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-20": {
-     "key": "stratiform",
-     "top_kft": 0.6,
-     "top_c": 20.6,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "LZ-1": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-36": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-46": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "KTTS": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "KXMR": {
-     "key": "stratiform",
-     "top_kft": 0.6,
-     "top_c": 20.5,
-     "iwp": 0.0,
-     "dbz": -10.0
-    }
-   },
-   "xs": "xs/xs_hrrr_2026120219z_f05.xsz",
-   "xs_src": "diagnosed from rain, snow and graupel",
-   "iso": {
-    "5": 4.03,
-    "0": 4.76,
-    "-5": 5.47,
-    "-10": 6.16,
-    "-20": 7.55
-   }
-  },
-  {
-   "fh": 6,
-   "valid": "2026-12-03T01:00Z",
-   "valid_short": "01Z",
-   "valid_label": "01Z Thu 03 Dec",
-   "image": "maps/cloudtype_hrrr_2026120219z_f06.png",
-   "data": "data/cols_hrrr_2026120219z_f06.bin",
-   "counts": {
-    "clear": 17831,
-    "stratiform": 4651,
-    "cumulus": 1347,
-    "tcu": 0,
-    "anvil_att": 0,
-    "anvil_det": 0,
-    "cirrus": 0
-   },
-   "sites": {
-    "LC-39A": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "LC-39B": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-41": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-40": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-37B": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-20": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "LZ-1": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-36": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-46": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "KTTS": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "KXMR": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    }
-   },
-   "xs": "xs/xs_hrrr_2026120219z_f06.xsz",
-   "xs_src": "diagnosed from rain, snow and graupel",
-   "iso": {
-    "5": 4.07,
-    "0": 4.78,
-    "-5": 5.47,
-    "-10": 6.14,
+    "-10": 6.21,
     "-20": 7.54
    }
   },
   {
-   "fh": 8,
-   "valid": "2026-12-03T03:00Z",
-   "valid_short": "03Z",
-   "valid_label": "03Z Thu 03 Dec",
-   "image": "maps/cloudtype_hrrr_2026120219z_f08.png",
-   "data": "data/cols_hrrr_2026120219z_f08.bin",
+   "fh": 3,
+   "valid": "2026-12-02T23:00Z",
+   "valid_short": "23Z",
+   "valid_label": "23Z Wed 02 Dec",
+   "image": "maps/cloudtype_hrrr_2026120220z_f03.png",
+   "data": "data/cols_hrrr_2026120220z_f03.bin",
    "counts": {
-    "clear": 18233,
-    "stratiform": 4758,
-    "cumulus": 838,
+    "clear": 17597,
+    "stratiform": 5035,
+    "cumulus": 1191,
+    "tcu": 0,
+    "anvil_att": 0,
+    "anvil_det": 0,
+    "cirrus": 6
+   },
+   "sites": {
+    "LC-39A": {
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
+     "iwp": 0.0,
+     "dbz": -10.0
+    },
+    "LC-39B": {
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
+     "iwp": 0.0,
+     "dbz": -10.0
+    },
+    "SLC-41": {
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
+     "iwp": 0.0,
+     "dbz": -10.0
+    },
+    "SLC-40": {
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
+     "iwp": 0.0,
+     "dbz": -10.0
+    },
+    "SLC-37B": {
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
+     "iwp": 0.0,
+     "dbz": -10.0
+    },
+    "SLC-20": {
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
+     "iwp": 0.0,
+     "dbz": -10.0
+    },
+    "LZ-1": {
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
+     "iwp": 0.0,
+     "dbz": -10.0
+    },
+    "SLC-36": {
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
+     "iwp": 0.0,
+     "dbz": -10.0
+    },
+    "SLC-46": {
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
+     "iwp": 0.0,
+     "dbz": -10.0
+    },
+    "KTTS": {
+     "key": "stratiform",
+     "top_kft": 0.6,
+     "top_c": 19.3,
+     "iwp": 0.0,
+     "dbz": -10.0
+    },
+    "KXMR": {
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
+     "iwp": 0.0,
+     "dbz": -10.0
+    }
+   },
+   "xs": "xs/xs_hrrr_2026120220z_f03.xsz",
+   "xs_src": "diagnosed from rain, snow and graupel",
+   "iso": {
+    "5": 3.99,
+    "0": 4.73,
+    "-5": 5.47,
+    "-10": 6.18,
+    "-20": 7.54
+   }
+  },
+  {
+   "fh": 4,
+   "valid": "2026-12-03T00:00Z",
+   "valid_short": "00Z",
+   "valid_label": "00Z Thu 03 Dec",
+   "image": "maps/cloudtype_hrrr_2026120220z_f04.png",
+   "data": "data/cols_hrrr_2026120220z_f04.bin",
+   "counts": {
+    "clear": 17967,
+    "stratiform": 4660,
+    "cumulus": 1202,
     "tcu": 0,
     "anvil_att": 0,
     "anvil_det": 0,
@@ -35971,192 +34827,87 @@
      "top_kft": null,
      "top_c": null,
      "iwp": 0.0,
-     "dbz": 0.0
+     "dbz": -10.0
     },
     "LC-39B": {
      "key": "clear",
      "top_kft": null,
      "top_c": null,
      "iwp": 0.0,
-     "dbz": 0.0
+     "dbz": -10.0
     },
     "SLC-41": {
      "key": "clear",
      "top_kft": null,
      "top_c": null,
      "iwp": 0.0,
-     "dbz": 0.0
+     "dbz": -10.0
     },
     "SLC-40": {
-     "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 14.3,
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
      "iwp": 0.0,
-     "dbz": 0.0
+     "dbz": -10.0
     },
     "SLC-37B": {
-     "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 14.3,
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
      "iwp": 0.0,
-     "dbz": 0.0
+     "dbz": -10.0
     },
     "SLC-20": {
-     "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 14.4,
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
      "iwp": 0.0,
-     "dbz": 0.0
+     "dbz": -10.0
     },
     "LZ-1": {
-     "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 14.4,
+     "key": "clear",
+     "top_kft": null,
+     "top_c": null,
      "iwp": 0.0,
-     "dbz": 0.0
+     "dbz": -10.0
     },
     "SLC-36": {
      "key": "clear",
      "top_kft": null,
      "top_c": null,
      "iwp": 0.0,
-     "dbz": 0.0
+     "dbz": -10.0
     },
     "SLC-46": {
      "key": "clear",
      "top_kft": null,
      "top_c": null,
      "iwp": 0.0,
-     "dbz": 0.0
+     "dbz": -10.0
     },
     "KTTS": {
      "key": "clear",
      "top_kft": null,
      "top_c": null,
      "iwp": 0.0,
-     "dbz": 0.0
+     "dbz": -10.0
     },
     "KXMR": {
      "key": "clear",
      "top_kft": null,
      "top_c": null,
      "iwp": 0.0,
-     "dbz": 0.0
+     "dbz": -10.0
     }
    },
-   "xs": "xs/xs_hrrr_2026120219z_f08.xsz",
+   "xs": "xs/xs_hrrr_2026120220z_f04.xsz",
    "xs_src": "diagnosed from rain, snow and graupel",
    "iso": {
-    "5": 4.09,
+    "5": 4.02,
     "0": 4.77,
-    "-5": 5.43,
-    "-10": 6.09,
-    "-20": 7.5
-   }
-  },
-  {
-   "fh": 9,
-   "valid": "2026-12-03T04:00Z",
-   "valid_short": "04Z",
-   "valid_label": "04Z Thu 03 Dec",
-   "image": "maps/cloudtype_hrrr_2026120219z_f09.png",
-   "data": "data/cols_hrrr_2026120219z_f09.bin",
-   "counts": {
-    "clear": 17898,
-    "stratiform": 5094,
-    "cumulus": 835,
-    "tcu": 0,
-    "anvil_att": 0,
-    "anvil_det": 0,
-    "cirrus": 2
-   },
-   "sites": {
-    "LC-39A": {
-     "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 14.1,
-     "iwp": 0.0,
-     "dbz": -4.1
-    },
-    "LC-39B": {
-     "key": "stratiform",
-     "top_kft": 5.2,
-     "top_c": 14.1,
-     "iwp": 0.0,
-     "dbz": 15.4
-    },
-    "SLC-41": {
-     "key": "stratiform",
-     "top_kft": 3.6,
-     "top_c": 16.6,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-40": {
-     "key": "stratiform",
-     "top_kft": 3.6,
-     "top_c": 16.6,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-37B": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-20": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "LZ-1": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-36": {
-     "key": "stratiform",
-     "top_kft": 3.6,
-     "top_c": 16.7,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "SLC-46": {
-     "key": "stratiform",
-     "top_kft": 3.6,
-     "top_c": 16.7,
-     "iwp": 0.0,
-     "dbz": -10.0
-    },
-    "KTTS": {
-     "key": "stratiform",
-     "top_kft": 3.6,
-     "top_c": 16.8,
-     "iwp": 0.0,
-     "dbz": 3.8
-    },
-    "KXMR": {
-     "key": "clear",
-     "top_kft": null,
-     "top_c": null,
-     "iwp": 0.0,
-     "dbz": -10.0
-    }
-   },
-   "xs": "xs/xs_hrrr_2026120219z_f09.xsz",
-   "xs_src": "diagnosed from rain, snow and graupel",
-   "iso": {
-    "5": 4.1,
-    "0": 4.78,
-    "-5": 5.46,
-    "-10": 6.12,
-    "-20": 7.5
+    "-5": 5.49,
+    "-10": 6.18,
+    "-20": 7.54
    }
   }
  ],
